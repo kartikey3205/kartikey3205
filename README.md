@@ -3,7 +3,7 @@
 # 🚀 Hello, I'm Kartikey Rai
 ### Electronics Engineer | Cyber Security Researcher | AI Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&lines=Mastering+Electronics+Engineering;Penetration+Testing+Expert;Python+Automation+Architect;Building+The+Future+with+AI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&lines=Mastering+Electronics+Engineering;Penetration+Testing+Expert;Python+Automation+Architect;Building+The+Future+with+AI" alt="Typing SVG" />
 
 ---
 
