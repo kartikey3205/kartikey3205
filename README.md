@@ -7,7 +7,7 @@
 
 ---
 
-### 🏢 Elite Cloud Private Limited
+### 🏢 Elite Cloud  Limited
 <img src="1781183275527.png" width="150" alt="1781183275527.png" />
 <p><i>Building scalable infrastructure and secure solutions at Elite Cloud Private Limited.</i></p>
 
